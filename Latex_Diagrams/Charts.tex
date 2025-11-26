@@ -1,0 +1,128 @@
+\documentclass{article}
+% \usepackage{fullpage}
+\usepackage[a4paper, margin=0.35in]{geometry}
+\usepackage{pgf-pie}
+\usepackage{graphicx}
+\usepackage{subfig}
+% \usepackage[margin=0.5in]{geometry}
+\usepackage{textcomp}
+\usepackage{pgfplots}
+
+\usepackage{tikz}
+\usepackage{tikz-qtree}
+\usetikzlibrary{trees} % this is to allow the fork right path
+
+
+\pgfplotsset{compat=1.9}
+
+\begin{document}
+ 
+    \begin{figure*}[t!]
+        \centering
+        \subfloat[Year of publication]{%
+        \begin{tikzpicture}
+         
+        % Pie chart 1
+        \pie[
+            polar,
+            explode = 0.1
+        ]{
+            4/2020,
+            11/2021,
+            19/2022,
+            12/2023,
+            31/2024,
+            23/2025
+        }
+        \end{tikzpicture}
+
+        \label{subfig:a}%
+        }\hfill
+        \subfloat[Venue of publication]{%
+            \begin{tikzpicture}
+         
+            % Pie chart 2
+            \pie[
+                polar,
+                explode = 0.1
+            ]{
+                15/Conferences,
+                66/Journals,
+                19/Other
+            }
+            \end{tikzpicture}
+            \label{subfig:b}%
+        }\\
+        \subfloat[Publishing institution]{%
+            \begin{tikzpicture}
+         
+            % Pie chart 3
+            \pie[
+                polar,
+                explode = 0.1
+            ]{
+                69/Academia,
+                12/Industry,
+                19/Collaboration
+            }
+            \end{tikzpicture}
+            \label{subfig:c}%
+        }\hfill
+        \subfloat[Comparison of number of publications vs venue types vs year of publication]{%
+
+        \begin{tikzpicture}
+        \begin{axis}[
+            ylabel=Number of Publications,
+            enlarge x limits=0.1,
+            legend style={at={(0.5,-0.1)},anchor=north,legend columns=-1},
+            ybar,
+            bar width=6pt,
+            symbolic x coords={2019,2020,2021,2022,2023,2024,2025,2026},
+            xtick=data
+        ]
+        \addplot [fill= blue]
+        	coordinates {
+                (2019,0) 
+                (2020,0) 
+                (2021,1)
+        		  (2022,1) 
+                (2023,0) 
+                (2024,2) 
+                (2025,0) 
+                (2026,0)};
+                
+        \addplot [fill=cyan]
+    	coordinates {
+                (2019,0) 
+                (2020,1) 
+                (2021,2)
+        		  (2022,3) 
+                (2023,1) 
+                (2024,6) 
+                (2025,4) 
+                (2026,0)};
+        \addplot [fill=yellow]
+    	coordinates {
+                (2019,0) 
+                (2020,0) 
+                (2021,0)
+        		  (2022,1) 
+                (2023,2) 
+                (2024,0) 
+                (2025,2) 
+                (2026,0)};
+        \legend{Conferences,Journals,Other}
+        \end{axis}
+        \end{tikzpicture}
+         
+        \label{subfig:d}%
+        }
+        % \caption{Caption}
+        \label{fig:fig}
+    \end{figure*}
+
+    
+    \clearpage %Page break
+    
+\end{document}
+

@@ -1,0 +1,235 @@
+\documentclass{article}
+\usepackage{fullpage}
+\usepackage[a4paper, landscape, margin=0.5in]{geometry}
+% \usepackage[a4paper, margin=0.5in]{geometry}
+% \usepackage[margin=0.5in]{geometry}
+\usepackage{textcomp}
+\usepackage{pgfplots}
+
+\usepackage{tikz}
+\usepackage{tikz-qtree}
+\usetikzlibrary{trees} % this is to allow the fork right path
+
+
+
+\usepackage{multirow}
+\usepackage{tabularx}
+\usepackage{booktabs}
+\usepackage{arydshln} % for dashed lines
+
+\begin{document}
+ 
+\begin{table*}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.2}
+
+\begin{tabularx}{\textwidth}{
+    c
+    X
+    X
+    X
+    X
+}
+\toprule
+\multicolumn{5}{c}{\textbf{Healthcare Services}} \\ \hline
+\textbf{References} &
+\textbf{Patient Monitoring \& Telehealth} &
+\textbf{Diagnostics \& Predictive Analytics} &
+\textbf{Health Information Management} &
+\textbf{Emergency Response Systems} \\
+\midrule
+
+1  & RTM            & DRP, CDSS        & EHR, HIE        &               \\ \hdashline
+2  & RTM            & DRP              &                 & CA            \\ \hdashline
+3  & RTM, CDM       & DRP              &                 & CA            \\ \hdashline
+4  & RTM            & DRP              & DSA             &               \\ \hdashline
+5  & RTM, PT        & CDSS             & EHR, DSA        &               \\ \hdashline
+6  & RTM            &                  & HIE             & CA            \\ \hdashline
+7  & RTM, TM        & DRP, CDSS        & EHR, HIE, DSA   &               \\ \hdashline
+8  & PT             & DRP, CDSS, CR    & EHR, HIE, DSA   &               \\ \hdashline
+9  & RTM, TM        & DRP, CR          & EHR, HIE, DSA   & EM            \\ \hdashline
+10 & RTM            &                  & HIE             &               \\ \hdashline
+11 & RTM, TM        & MID              &                 &               \\ \hdashline
+12 & RTM, TM        & DRP              & DSA             &               \\ \hdashline
+13 & RTM            &                  &                 &               \\ \hdashline
+14 &                &                  & DSA             &               \\ \hdashline
+15 & RTM, PT        & CDSS, RS         &                 & CA            \\ \hdashline
+16 & RTM, TM, PT    & DRP              & DSA             &               \\ \hdashline
+17 & RTM            & DRP              & DSA             &               \\ \hdashline
+18 & RTM            & DRP              &                 &               \\ \hdashline
+19 & RTM            & DRP              & DSA             & CA            \\ \hdashline
+20 & RTM, CDM       & DRP              & EHR, DSA        & CA            \\ \hdashline
+21 & PT             & DRP, CDSS        & EHR, DSA        &               \\ \hdashline
+22 & RTM, TM        & DRP, CDSS        & EHR             &               \\ \hdashline
+23 & RTM, TM, PT    & DRP, CDSS        & EHR             &               \\ \hdashline
+24 & RTM            & CDSS, RS         &                 &               \\ \hdashline
+25 & RTM, TM        & DRP              &                 &               \\ \hdashline
+26 & RTM, TM        &                  &                 &               \\
+\midrule
+
+\multicolumn{5}{l}{
+\textbf{RTM} = Real-time Monitoring;\;
+\textbf{CDM} = Chronic Disease Management;\;
+\textbf{TM} = Telemedicine;\;
+\textbf{PT} = Personalized Treatment;
+} \\
+
+\multicolumn{5}{l}{
+\textbf{DRP} = Disease-Risk Prediction;\;
+\textbf{CDSS} = Clinical Decision Support System;\;
+\textbf{RS} = Robot-Assisted Surgery;\;
+\textbf{CR} = Clinical Research;
+} \\
+
+\multicolumn{5}{l}{
+\textbf{MID} = Medical Imaging Diagnostics;\;
+\textbf{EHR} = Electronic Health Records Management;\;
+\textbf{HIE} = Health Information Exchange;
+} \\
+
+\multicolumn{5}{l}{
+\textbf{DSA} = Data Storage \& Archiving;\;
+\textbf{EM} = Emergency Medical Services;\;
+\textbf{CA} = Critical Alerting / Intervention;
+} \\
+
+\bottomrule
+\end{tabularx}
+
+\end{table*}
+
+\clearpage
+
+\begin{table*}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.2}
+
+\begin{tabularx}{\textwidth}{c X X X}
+\toprule
+\multicolumn{4}{c}{\textbf{Complementary Technologies}} \\ \hline
+\textbf{References} &
+\textbf{Smart Devices} &
+\textbf{Artificial Intelligence} &
+\textbf{Networks \& Computing Infrastructure} \\
+\midrule
+
+1  & IoMT, BS & AI          & 5G, MEC    \\ \hdashline
+2  &          & AI          & EFC        \\ \hdashline
+3  & BS       & AI          & MEC, EFC   \\ \hdashline
+4  & IoMT, BS & AAI         & EFC        \\ \hdashline
+5  & IoMT     & AAI         & EFC        \\ \hdashline
+6  & IoMT     &             & EFC        \\ \hdashline
+7  & IoMT, BS & AAI         & MEC        \\ \hdashline
+8  &          & AI          &            \\ \hdashline
+9  & IoMT     & AI          & MEC        \\ \hdashline
+10 & IoMT     &             & EFC        \\ \hdashline
+11 & IoMT     & AI          & 5G, EFC    \\ \hdashline
+12 & IoMT     & AI          &            \\ \hdashline
+13 & IoMT     & AI          &            \\ \hdashline
+14 &          & AI          &            \\ \hdashline
+15 & R        & AI          & EFC        \\ \hdashline
+16 & IoMT     & AI          &            \\ \hdashline
+17 & IoMT     & AAI, XAI    & EFC        \\ \hdashline
+18 & IoMT     & AI          & EFC        \\ \hdashline
+19 & IoMT, BS & AI          & EFC        \\ \hdashline
+20 & IoMT     & AI          & EFC        \\ \hdashline
+21 &          & AI          &            \\ \hdashline
+22 & IoMT, BS & XAI         &            \\ \hdashline
+23 & IoMT     & AI          & EFC        \\ \hdashline
+24 & R        & AI          & EFC        \\ \hdashline
+25 & IoMT     & AI          & 5G, EFC    \\ \hdashline
+26 & IoMT     &             & EFC        \\
+\midrule
+
+\multicolumn{4}{l}{
+\textbf{IoMT} = IoMT / IoHT devices;\;
+\textbf{BS} = Biosensors;\;
+\textbf{R} = Robotics
+} \\
+
+\multicolumn{4}{l}{
+\textbf{AI} = AI/ML/DL;\;
+\textbf{AAI} = Advanced AI Models (GAI/SSL);\;
+\textbf{XAI} = Explainable AI
+} \\
+
+\multicolumn{4}{l}{
+\textbf{5G} = 5G networks;\;
+\textbf{MEC} = Mobile Edge Computing System;\;
+\textbf{EFC} = Edge–Cloud / Edge–Fog–Cloud Framework
+} \\
+
+\bottomrule
+\end{tabularx}
+
+\end{table*}
+
+
+\clearpage
+
+\begin{table*}[htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.2}
+
+\begin{tabularx}{\textwidth}{c X X}
+\toprule
+\multicolumn{3}{c}{\textbf{Interoperability \& Compliance}} \\ \hline
+\textbf{References} &
+\textbf{Data Standards \& Integration} &
+\textbf{Security \& Privacy} \\
+\midrule
+
+1  & FHIR            & AC, RC        \\ \hdashline
+2  & REST, BC        &               \\ \hdashline
+3  &                 &               \\ \hdashline
+4  & REST, BC        &               \\ \hdashline
+5  & BC              & DE            \\ \hdashline
+6  &                 & RC            \\ \hdashline
+7  & FHIR            &               \\ \hdashline
+8  &                 & RC            \\ \hdashline
+9  &                 &               \\ \hdashline
+10 &                 & AC, DE, ZTS   \\ \hdashline
+11 &                 & RC            \\ \hdashline
+12 &                 & RC            \\ \hdashline
+13 &                 &               \\ \hdashline
+14 & FHIR, REST, BC  & RC            \\ \hdashline
+15 &                 &               \\ \hdashline
+16 &                 & RC            \\ \hdashline
+17 &                 & RC            \\ \hdashline
+18 &                 &               \\ \hdashline
+19 & BC              &               \\ \hdashline
+20 & FHIR            & RC            \\ \hdashline
+21 &                 & RC            \\ \hdashline
+22 &                 & RC            \\ \hdashline
+23 &                 & RC            \\ \hdashline
+24 &                 & RC            \\ \hdashline
+25 & BC              &               \\ \hdashline
+26 &                 & ZTS           \\
+\midrule
+
+\multicolumn{3}{l}{
+\textbf{FHIR} = Fast Healthcare Interoperability Resources;\;
+\textbf{REST} = REST APIs;\;
+\textbf{BC} = Blockchain
+} \\
+
+\multicolumn{3}{l}{
+\textbf{AC} = Access Control Frameworks;\;
+\textbf{RC} = Regulatory Compliance;\;
+\textbf{DE} = Data Encryption
+} \\
+
+\multicolumn{3}{l}{
+\textbf{ZTS} = Zero Trust Security Model
+} \\
+
+\bottomrule
+\end{tabularx}
+
+\end{table*}
+
+\end{document}
+

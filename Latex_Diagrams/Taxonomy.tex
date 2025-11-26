@@ -1,0 +1,245 @@
+\documentclass{article}
+\usepackage{fullpage}
+\usepackage[a3paper, landscape, margin=0.5in]{geometry}
+% \usepackage[margin=0.5in]{geometry}
+\usepackage{tikz}
+\usepackage{tikz-qtree}
+\usetikzlibrary{trees} % this is to allow the fork right path
+
+\begin{document}
+ 
+    \begin{tikzpicture}[level distance=1.25in,sibling distance=.25in,scale=0.8]
+    \tikzset{edge from parent/.style= 
+                {thick, draw,
+                    edge from parent fork right},every tree node/.style={draw,minimum width=1in,text width=1in, align=center},grow'=right}
+    \Tree 
+        [.{Enhancing Patient Healthcare using Edge and Cloud Computing}
+            [.{Complementary Enabling Technologies}
+                [.{Internet of Things (IoT/IoMT) } 
+                    {Network Structures}
+                    {Medical Instruments & Biosensors}
+                    {Fixed \& Ambient Sensors}
+                    {Wearable \& Portable Devices}
+                ]
+                [.{Artificial Intelligence (AI/ML/DL) } 
+                    {Machine/Deep Learning Techniques}
+                    {Advanced AI Models (GAI/SSL}
+                    {Trust and Interpretability (XAI)}
+                ]
+                [.{Communication Networks (5G/Wireless) } 
+                    {High-Speed Cellular Networks (5G/MEC)}
+                    {IoT/Sensor Protocols (MQTT/CoAP)}
+                    {Wireless Architectures (WSN/WBAN)}
+                ]
+                [.{Data Security \& Integrity Technologies }
+                    {Blockchain}
+                    {Cryptography}
+                    {Privacy Mechanisms \& Compliance}
+                ]
+            ] 
+            [.{Data Interoperability and Standards}
+                [.{Data Standards \& Integration Mechanisms } 
+                    {FHIR}
+                    {REST APIs}
+                ]
+                [.{Security \& Regulatory Compliance }
+                    {HIPAA and GDPR Compliance}
+                    {Access Control}
+                ]
+            ]
+        ]
+    \tikzset{edge from parent/.style= 
+                {thick, draw,
+                    edge from parent fork left},every tree node/.style={draw,minimum width=1in,text width=1in, align=center},grow'=left}
+    
+        \Tree 
+        [.\node[draw=none]{}; 
+            [.{ Healthcare Services}
+                [.{Personalized Care \& Treatment} 
+                    {Telemedicine}
+                    {Personalized Treatment}
+                    {Clinical Decision Support (CDSS)}
+                ]
+                [.{Health Information Management} 
+                    {Electronic Health Records (EHR) Management}
+                    {Health Information Exchange (HIE)}
+                    {Data Archiving/Big Data Management}
+                ]
+                [.{Diagnostics and Predictive Analytics} 
+                    {Biomedical Research}
+                    {Disease Prediction/Risk Stratification}
+                    {Medical Imaging/Image Analysis}
+                ]
+                [.{Emergency Response Systems } 
+                    {Emergency Medical Services (EMS)}
+                    {Critical Alerting/Intervention}
+                ]
+                [.{Patient Monitoring \& Remote Care } 
+                    {In-Home Care}
+                    {Chronic Disease Management}
+                    {Real-Time/Continuous Monitoring (RPM)}
+                ]
+            ]
+        ]
+    \end{tikzpicture}     
+
+    \clearpage
+
+
+
+    \begin{tikzpicture}[level distance=2.1in,sibling distance=.25in,scale=0.92]
+    \tikzset{edge from parent/.style= 
+                {thick, draw,
+                    edge from parent fork right},every tree node/.style={draw,minimum width=1.5in,text width=1.5in, align=center},grow'=right}
+    \Tree 
+        [.{Enhancing Patient Healthcare using Edge and Cloud Computing}
+            [.{Complementary Technologies}
+                [.{Internet of Things \break (IoT) } 
+                    {Internet of Medical \break Things (IoMT)}
+                    {Medical Instruments \& Biosensors}
+                    {Wearable \& Portable Devices}
+                ]
+                [.{Artificial Intelligence \break (AI/ML/DL) } 
+                    {Machine/Deep Learning}
+                    {Advanced AI \break Models (GAI/SSL)}
+                    {Trust and \break Interpretability AI (XAI)}
+                ]
+                [.{Communication Networks (5G/Wireless) } 
+                    {High-Speed Cellular Networks (5G/MEC)}
+                    {Wireless Architectures (WSN/WBAN)}
+                    {IoT/Sensor Protocols (MQTT/CoAP)}
+                ]
+            ] 
+            [.{ Interoperability \& Compliance}
+                [.{Data Standards \& Integration Mechanisms } 
+                    {FHIR}
+                    {REST APIs}
+                    {Blockchain}
+                ]
+                [.{Regulatory Compliance }
+                    {HIPAA}
+                    {GDPR}
+                ]
+                [.{Security and Privacy }
+                    {Access Control}
+                    {Zero Trust \break Security Model}
+                ]
+            ]
+        ]
+    \tikzset{edge from parent/.style= 
+                {thick, draw,
+                    edge from parent fork left},every tree node/.style={draw,minimum width=1.5in,text width=1.5in, align=center},grow'=left}
+    
+        \Tree 
+        [.\node[draw=none]{}; 
+            [.{ Healthcare \break Services}
+                [.{Emergency \break Response Systems } 
+                    {Emergency \break Medical Services  (EMS)}
+                    {Critical Alerting/Intervention}
+                ]
+                [.{Health \break Information Management} 
+                    {Electronic Health Records (EHR) Management}
+                    {Health Information Exchange (HIE)}
+                    {Big Data Management}
+                    {Data Archiving}
+                ]
+                [.{Diagnostics \& \break Predictive Analytics} 
+                    {Biomedical Research}
+                    {Disease Prediction}
+                    {Medical Image Analysis}
+                ]
+                [.{Patient Monitoring \& \break Personalised Treatment } 
+                    {In-Home Care}
+                    {Telemedicine}
+                    {Clinical Decision Support System \break (CDSS)}
+                    {Chronic Disease Management}
+                    {Real-Time Monitoring  \break (RPM)}
+                ]
+            ]
+        ]
+    \end{tikzpicture}     
+
+
+  \clearpage
+
+
+
+    \begin{tikzpicture}[level distance=2in,sibling distance=.22in,scale=0.92]
+    \tikzset{edge from parent/.style= 
+                {   thick, 
+                    draw,
+                    edge from parent fork right},
+                    every tree node/.style={draw,minimum width=1.4in,text width=1.4in, align=center, font=\sffamily},
+                    every leaf node/.style={draw=none,text width= 1.6in, align=left},
+                    grow'=right
+                }
+    \Tree 
+        [.{Enhancing Patient Healthcare using Edge and Cloud Computing}
+            [.{Complementary Technologies}
+                [.{Smart Devices } 
+                    {IoMT / IoHT devices}
+                    {Biosensors}
+                    {Robotics}
+                ]
+                [.{Artificial Intelligence } 
+                    {AI/ML/DL}
+                    {Advanced AI \break Models (GAI/SSL)}
+                    {Explainable AI (XAI)}
+                ]
+                [.{Networks \& Computing\break Infrastructure } 
+                    {5G networks}
+                    {Mobile Edge Computing (MEC)}
+                    {Edge–Cloud/Edge–Fog–Cloud\break Framework}
+                ]
+            ] 
+            [.{ Interoperability \& Compliance}
+                [.{Data Standards \& Integration } 
+                    {FHIR}
+                    {REST APIs}
+                    {Blockchain}
+                ]
+                [.{Security and Privacy }
+                    {Regulatory Compliance \break (HIPPA, GDPR) }
+                    {Access Control \break Frameworks}
+                    {Data Encryption}
+                    {Zero Trust Security}
+                ]
+            ]
+        ]
+    \tikzset{edge from parent/.style= 
+                {   thick, 
+                    draw,
+                    edge from parent fork left},
+                    every tree node/.style={draw,minimum width=1.4in,text width=1.4in, align=center, font=\sffamily},
+                    every leaf node/.style={draw=none,text width= 1.6in, align=right},
+                    grow'=left}
+    
+        \Tree 
+        [.\node[draw=none]{}; 
+            [.{ Healthcare \break Services}
+               [.{Emergency Response \break Systems } 
+                    {Critical Alerting\break/Intervention}
+                    {Emergency Medical\break Services}
+                ]
+                [.{Health Information\break Management} 
+                    {Data Storage\break\& Archiving}
+                    {Health Information\break Exchange}
+                    {Electronic Health Records Management }
+                ]
+                [.{Diagnostics \& \break Predictive Analytics}
+                    {Clinical Research}
+                    {Robot-Assisted Surgery}
+                    {Medical Imaging\break \& Diagnostics}
+                    {Clinical Decision \break Support System (CDSS)}
+                    {Disease-Risk Prediction}
+                ]
+                [.{Patient Monitoring \& \break Telehealth} 
+                    {Personalized Treatment}
+                    {Chronic Disease Management}
+                    {Real-time Monitoring}
+                ]
+            ]
+        ]
+    \end{tikzpicture}     
+\end{document}
+
